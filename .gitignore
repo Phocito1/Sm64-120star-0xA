@@ -1,0 +1,12 @@
+# the game, save states and builds never belong in here
+*.z64
+*.n64
+*.v64
+*.pkl
+*.tri
+*.eep
+*.mp4
+emulator/build/
+route/work/
+__pycache__/
+.built_by_script

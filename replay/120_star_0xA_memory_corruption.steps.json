@@ -1,0 +1,97 @@
+[
+[
+0,
+"Setup",
+"The sound option is set to Headset, because the glitch needs it. Everything is done with the stick, B, Start, R and one C button. A is never pressed."
+],
+[
+1706,
+"A quick trip for the camera",
+"Mario makes a short first visit to Bob-omb Battlefield, only to switch on the Fixed camera in the pause menu."
+],
+[
+3189,
+"To the pond",
+"Mario needs the steep wall under the water of this pond."
+],
+[
+3873,
+"Building speed",
+"Walking against the steep wall under the water adds backward speed on every step. The game sets no limit for it."
+],
+[
+4600,
+"Building speed",
+"He stays on the spot while the speed grows. This takes about 80 minutes."
+],
+[
+149200,
+"Setting up the glitch",
+"Mario is now so fast that he moves between invisible copies of the map. The camera can't keep up, so one of his sounds ends up far outside the range the game expects."
+],
+[
+150772,
+"0 to 120 stars",
+"The sound chip overwrote its own command list, lost its place and copied junk over the save data in memory. The game now counts 120 stars, and it keeps running."
+],
+[
+151200,
+"Slowing down",
+"Mario is still far too fast to get home. He loses speed until it fits a step back into the real map."
+],
+[
+176700,
+"Lining up the last step",
+"His speed now fits. The next step will carry him back into the real map, above the castle lake."
+],
+[
+177216,
+"Back in the real map",
+"He drops into the castle lake, and the water stops him."
+],
+[
+177340,
+"Back to the castle",
+"Swim to the nearest shore, then dive and roll out again and again. That is faster than running, and it only needs B."
+],
+[
+177889,
+"Bob-omb Battlefield",
+"The counter on screen still shows 0. It only updates when Mario touches a star, so he goes to get one."
+],
+[
+178292,
+"First hidden warp",
+"Standing still on this spot takes Mario across the level."
+],
+[
+178366,
+"Eight coins",
+"The game only writes the save if something in it changed. The glitch left the coin record at 7, so 8 coins are enough."
+],
+[
+178504,
+"Up the mountain",
+"Dives and rollouts again, up to a second hidden warp."
+],
+[
+179028,
+"Second hidden warp",
+"It skips part of the climb."
+],
+[
+179293,
+"King Bob-omb",
+"Get behind him, grab him with B and throw him. Three times."
+],
+[
+179945,
+"The star",
+"His speed is kept during the text, so he can dive at the star as soon as the game lets him move."
+],
+[
+180199,
+"120 on the counter",
+"Touching the star updates the counter. The save menu is answered with Start."
+]
+]

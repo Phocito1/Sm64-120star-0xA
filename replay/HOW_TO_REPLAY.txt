@@ -1,0 +1,17 @@
+120 star 0xA memory corruption - replay notes
+
+Files
+  120_star_0xA_memory_corruption.m64   controller inputs from power-on, 180,552 controller reads (sha1 106ba84694c6395d9089135200e96224bedcde3f)
+  120_star_0xA_memory_corruption.json  the same inputs, one 32-bit value per read (sha1 f378478570d5f07931c3e742cf04abdb3375ed2a)
+Game: Super Mario 64, US, unmodified (sha1 9bef1128717f958171a4afac3ed78ee2bb4e86ce), blank save. The game is not included.
+A is never pressed. Buttons used: stick, B, Start, R, C-left.
+Time: video interrupt of the last input, 361,731 at 59.826 per second = 1:40:46 from power-on.
+
+Emulator: a modified ares v148 (see the emulator folder). The .m64 does not store these settings. The run was only shown with them, and play.py uses them by default:
+  - sound timing start phase 366
+  - recompilers from power-on, interpreters from controller read 150761 to 151090, then recompilers again
+Not tested on stock ares, another emulator or a console. Ordinary .m64 players are not expected to reproduce the glitch.
+
+What the 120 is: the game's own star counter. The glitch copies junk over the save data. 101 of the counted bits are real stars,
+19 are bits with no star behind them, and 19 real stars are missing.
+This is memory corruption, not code execution: no code supplied by the player runs.

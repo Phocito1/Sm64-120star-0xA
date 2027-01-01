@@ -1,0 +1,156 @@
+start count 0 polls 180552
+vi 1 poll 0 coins 0
+vi 1 poll 0 HUD stars 0 save modified 0
+vi 14 poll 0 coins 14
+vi 14 poll 0 HUD stars 30848 save modified 50
+vi 48 poll 0 coins 0
+vi 48 poll 0 HUD stars 0 save modified 0
+vi 58 poll 0 STAR COUNT 0 -> 35 save ffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000
+vi 59 poll 0 STAR COUNT 35 -> 147 save ffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000
+vi 60 poll 0 STAR COUNT 147 -> 182 save ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000
+vi 115 poll 0 STAR COUNT 182 -> 0 save ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+vi 115 poll 0 HUD stars 0 save modified 1
+vi 127 poll 0 HUD stars 0 save modified 0
+vi 133 poll 0 HUD stars 0 save modified 1
+vi 145 poll 0 HUD stars 0 save modified 0
+vi 151 poll 0 HUD stars 0 save modified 1
+vi 163 poll 0 HUD stars 0 save modified 0
+vi 169 poll 0 HUD stars 0 save modified 1
+vi 181 poll 0 HUD stars 0 save modified 0
+56s vi 3000 poll 1314 stars 0
+118s vi 6000 poll 2791 stars 0
+179s vi 9000 poll 4247 stars 0
+206s vi 12000 poll 5747 stars 0
+221s vi 15000 poll 7247 stars 0
+237s vi 18000 poll 8747 stars 0
+253s vi 21000 poll 10247 stars 0
+268s vi 24000 poll 11747 stars 0
+282s vi 27000 poll 13247 stars 0
+296s vi 30000 poll 14747 stars 0
+311s vi 33000 poll 16247 stars 0
+326s vi 36000 poll 17747 stars 0
+341s vi 39000 poll 19247 stars 0
+356s vi 42000 poll 20747 stars 0
+371s vi 45000 poll 22247 stars 0
+387s vi 48000 poll 23747 stars 0
+402s vi 51000 poll 25247 stars 0
+416s vi 54000 poll 26747 stars 0
+431s vi 57000 poll 28247 stars 0
+445s vi 60000 poll 29747 stars 0
+460s vi 63000 poll 31247 stars 0
+475s vi 66000 poll 32747 stars 0
+491s vi 69000 poll 34247 stars 0
+506s vi 72000 poll 35747 stars 0
+522s vi 75000 poll 37247 stars 0
+539s vi 78000 poll 38747 stars 0
+554s vi 81000 poll 40247 stars 0
+568s vi 84000 poll 41747 stars 0
+582s vi 87000 poll 43247 stars 0
+597s vi 90000 poll 44747 stars 0
+613s vi 93000 poll 46247 stars 0
+628s vi 96000 poll 47747 stars 0
+643s vi 99000 poll 49247 stars 0
+658s vi 102000 poll 50747 stars 0
+673s vi 105000 poll 52247 stars 0
+688s vi 108000 poll 53747 stars 0
+703s vi 111000 poll 55247 stars 0
+720s vi 114000 poll 56747 stars 0
+736s vi 117000 poll 58247 stars 0
+753s vi 120000 poll 59747 stars 0
+769s vi 123000 poll 61247 stars 0
+784s vi 126000 poll 62747 stars 0
+798s vi 129000 poll 64247 stars 0
+813s vi 132000 poll 65747 stars 0
+827s vi 135000 poll 67247 stars 0
+843s vi 138000 poll 68747 stars 0
+858s vi 141000 poll 70247 stars 0
+873s vi 144000 poll 71747 stars 0
+888s vi 147000 poll 73247 stars 0
+903s vi 150000 poll 74747 stars 0
+917s vi 153000 poll 76247 stars 0
+931s vi 156000 poll 77747 stars 0
+945s vi 159000 poll 79247 stars 0
+960s vi 162000 poll 80747 stars 0
+976s vi 165000 poll 82247 stars 0
+992s vi 168000 poll 83747 stars 0
+1008s vi 171000 poll 85247 stars 0
+1023s vi 174000 poll 86747 stars 0
+1039s vi 177000 poll 88247 stars 0
+1056s vi 180000 poll 89747 stars 0
+1071s vi 183000 poll 91247 stars 0
+1087s vi 186000 poll 92747 stars 0
+1102s vi 189000 poll 94247 stars 0
+1116s vi 192000 poll 95747 stars 0
+1131s vi 195000 poll 97247 stars 0
+1145s vi 198000 poll 98747 stars 0
+1160s vi 201000 poll 100247 stars 0
+1174s vi 204000 poll 101747 stars 0
+1189s vi 207000 poll 103247 stars 0
+1203s vi 210000 poll 104747 stars 0
+1217s vi 213000 poll 106247 stars 0
+1231s vi 216000 poll 107747 stars 0
+1246s vi 219000 poll 109247 stars 0
+1260s vi 222000 poll 110747 stars 0
+1274s vi 225000 poll 112247 stars 0
+1288s vi 228000 poll 113747 stars 0
+1302s vi 231000 poll 115247 stars 0
+1316s vi 234000 poll 116747 stars 0
+1330s vi 237000 poll 118247 stars 0
+1345s vi 240000 poll 119747 stars 0
+1359s vi 243000 poll 121247 stars 0
+1373s vi 246000 poll 122747 stars 0
+1388s vi 249000 poll 124247 stars 0
+1402s vi 252000 poll 125747 stars 0
+1417s vi 255000 poll 127247 stars 0
+1431s vi 258000 poll 128747 stars 0
+1446s vi 261000 poll 130247 stars 0
+1460s vi 264000 poll 131747 stars 0
+1474s vi 267000 poll 133247 stars 0
+1489s vi 270000 poll 134747 stars 0
+1503s vi 273000 poll 136247 stars 0
+1518s vi 276000 poll 137747 stars 0
+1532s vi 279000 poll 139247 stars 0
+1545s vi 282000 poll 140747 stars 0
+1559s vi 285000 poll 142247 stars 0
+1573s vi 288000 poll 143747 stars 0
+1587s vi 291000 poll 145247 stars 0
+1600s vi 294000 poll 146747 stars 0
+1614s vi 297000 poll 148247 stars 0
+1644s vi 300000 poll 149747 stars 0
+interpreters from poll 150761 vi 302028
+vi 302049 poll 150772 STAR COUNT 0 -> 120 save 18c518c518c518c5ffffffffffffffffffffffffffffffff20c518c520c518c5210720c5210720c50000000000000000
+recompilers again from poll 151090 vi 302686
+1717s vi 303000 poll 151247 stars 120
+1728s vi 306000 poll 152747 stars 120
+1740s vi 309000 poll 154247 stars 120
+1752s vi 312000 poll 155747 stars 120
+1764s vi 315000 poll 157247 stars 120
+1776s vi 318000 poll 158747 stars 120
+1801s vi 321000 poll 160247 stars 120
+1819s vi 324000 poll 161747 stars 120
+1831s vi 327000 poll 163247 stars 120
+1844s vi 330000 poll 164747 stars 120
+1857s vi 333000 poll 166247 stars 120
+1869s vi 336000 poll 167747 stars 120
+1881s vi 339000 poll 169247 stars 120
+1893s vi 342000 poll 170747 stars 120
+1905s vi 345000 poll 172247 stars 120
+1917s vi 348000 poll 173747 stars 120
+1928s vi 351000 poll 175247 stars 120
+1941s vi 354000 poll 176747 stars 120
+1997s vi 357000 poll 178210 stars 120
+vi 357480 poll 178450 coins 1
+vi 357500 poll 178460 coins 2
+vi 357518 poll 178469 coins 3
+vi 357532 poll 178476 coins 4
+vi 357542 poll 178481 coins 5
+vi 357558 poll 178489 coins 6
+vi 357574 poll 178497 coins 7
+vi 357588 poll 178504 coins 8
+2055s vi 360000 poll 179710 stars 120
+vi 360978 poll 180199 HUD stars 120 save modified 1
+vi 361701 poll 180540 HUD stars 120 save modified 0
+vi 361731 last input
+frames 29115 seconds 486.131 rate 59.8912
+encoder exit 0
+END vi 362152 polls 180762 stars 120 HUD 120 save modified 0 last poll at vi 362151 2098s
